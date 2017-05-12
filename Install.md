@@ -1,3 +1,9 @@
+# Install
+
+The script used for the installation of OMPCloud uses the Debian package manager (`apt`, `apt-get`), so it only works for Debian-based linux distributions (Debian, Ubuntu, Linux Mint etc).
+
+For other users, feel free to adapt the installation script to your system in order to download the necessary packages.
+
 ## Install from source
 
 Inside the main directory of ompcloud run:
@@ -6,7 +12,7 @@ Inside the main directory of ompcloud run:
 
 or
 
-`make <ompcloud-install-dir>` for installing at custom directory.
+`make <ompcloud-install-dir>` for installing at a custom directory.
 
 ### Environment Variables
 
