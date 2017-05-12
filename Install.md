@@ -1,0 +1,45 @@
+## Install from source
+
+Inside the main directory of ompcloud run:
+
+`make` for installing at the default directory (`/home/ubuntu/workspace`)
+
+or
+
+`make <ompcloud-install-dir>` for installing at custom directory.
+
+### Environment Variables
+
+Assuming the following values:
+
+```
+<HADOOP_HOME> = <ompcloud-install-dir>/hadoop-2.7.3
+<SPARK_HOME>  = <ompcloud-install-dir>/spark-2.1.0-bin-hadoop2.7
+<LIBOMPTARGET_BUILD> = <ompcloud-install-dir>/libomptarget-build
+```
+
+Add the following lines to your `~/.<shell>rc` file (`<shell>` being bash, zsh etc):
+
+```
+PATH="<HADOOP_HOME>/bin:<HADOOP_HOME>/sbin:<SPARK_HOME>/bin:$PATH"
+LIBRARY_PATH="<LIBOMPTARGET_BUILD>/lib:/usr/local/lib:$LIBRARY_PATH"
+LD_LIBRARY_PATH="<LIBOMPTARGET_BUILD>/lib:/usr/local/lib:$LD_LIBRARY_PATH"
+```
+
+## Install from release
+
+Inside the main directory of the release of ompcloud run:
+
+`make`
+
+The installation will occur in the release directory.
+
+### Environment Variables
+
+Add the following lines to your `~/.<shell>rc` file (`<shell>` being bash, zsh etc):
+
+```
+PATH="<ompcloud-release-dir>/bin:<ompcloud-release-dir>/sbin:<ompcloud-release-dir>/bin:$PATH"
+LIBRARY_PATH="<ompcloud-release-dir>/lib:/usr/local/lib:$LIBRARY_PATH"
+LD_LIBRARY_PATH="<ompcloud-release-dir>/lib:/usr/local/lib:$LD_LIBRARY_PATH"
+```
