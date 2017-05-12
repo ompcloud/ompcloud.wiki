@@ -1,10 +1,8 @@
-# Install
-
 The script used for the installation of OMPCloud uses the Debian package manager (`apt`, `apt-get`), so it only works for Debian-based linux distributions (Debian, Ubuntu, Linux Mint etc).
 
 For other users, feel free to adapt the installation script to your system in order to download the necessary packages.
 
-## Install from source
+# Install from source
 
 Inside the main directory of ompcloud run:
 
@@ -32,7 +30,7 @@ LIBRARY_PATH="<LIBOMPTARGET_BUILD>/lib:/usr/local/lib:$LIBRARY_PATH"
 LD_LIBRARY_PATH="<LIBOMPTARGET_BUILD>/lib:/usr/local/lib:$LD_LIBRARY_PATH"
 ```
 
-## Install from release
+# Install from release
 
 Inside the main directory of the release of ompcloud run:
 
