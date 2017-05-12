@@ -14,7 +14,7 @@ Our toolset relies on our custom version of LLVM and Clang that are available [h
 
 ## Instantiate a cluster
 
-If you want to run an application on AWS, you need to setup your cluster. The cluster can be easily instantiate using [*cgcloud*](https://github.com/ompcloud/cgcloud), the  command is directly available in the container. 
+If you want to offload the computation to a cluster, you previously need to set it up.
 
 ## Configuration of the OmpCloud runtime
 
