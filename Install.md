@@ -25,9 +25,9 @@ Assuming the following values:
 Add the following lines to your `~/.<shell>rc` file (`<shell>` being bash, zsh etc):
 
 ```
-PATH="<HADOOP_HOME>/bin:<HADOOP_HOME>/sbin:<SPARK_HOME>/bin:$PATH"
-LIBRARY_PATH="<LIBOMPTARGET_BUILD>/lib:/usr/local/lib:$LIBRARY_PATH"
-LD_LIBRARY_PATH="<LIBOMPTARGET_BUILD>/lib:/usr/local/lib:$LD_LIBRARY_PATH"
+export PATH="<HADOOP_HOME>/bin:<HADOOP_HOME>/sbin:<SPARK_HOME>/bin:$PATH"
+export LIBRARY_PATH="<LIBOMPTARGET_BUILD>/lib:/usr/local/lib:$LIBRARY_PATH"
+export LD_LIBRARY_PATH="<LIBOMPTARGET_BUILD>/lib:/usr/local/lib:$LD_LIBRARY_PATH"
 ```
 
 # Install from release
@@ -43,7 +43,7 @@ The installation will occur in the release directory.
 Add the following lines to your `~/.<shell>rc` file (`<shell>` being bash, zsh etc):
 
 ```
-PATH="<ompcloud-release-dir>/bin:<ompcloud-release-dir>/sbin:<ompcloud-release-dir>/bin:$PATH"
-LIBRARY_PATH="<ompcloud-release-dir>/lib:/usr/local/lib:$LIBRARY_PATH"
-LD_LIBRARY_PATH="<ompcloud-release-dir>/lib:/usr/local/lib:$LD_LIBRARY_PATH"
+export PATH="<ompcloud-release-dir>/bin:<ompcloud-release-dir>/sbin:<ompcloud-release-dir>/bin:$PATH"
+export LIBRARY_PATH="<ompcloud-release-dir>/lib:/usr/local/lib:$LIBRARY_PATH"
+export LD_LIBRARY_PATH="<ompcloud-release-dir>/lib:/usr/local/lib:$LD_LIBRARY_PATH"
 ```
